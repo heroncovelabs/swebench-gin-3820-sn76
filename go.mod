@@ -1,6 +1,6 @@
 module github.com/gin-gonic/gin
 
-go 1.20
+go 1.23
 
 require (
 	github.com/bytedance/sonic v1.10.2
@@ -13,7 +13,7 @@ require (
 	github.com/stretchr/testify v1.8.4
 	github.com/ugorji/go/codec v1.2.12
 	golang.org/x/net v0.20.0
-	google.golang.org/protobuf v1.32.0
+	google.golang.org/protobuf v1.36.12
 	gopkg.in/yaml.v3 v3.0.1
 )
 
